@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caesar Cipher — DecodeLabs Project 2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <div class="wrapper">
+
+    <!-- HEADER -->
+    <header class="header">
+      <div class="header-left">
+        <div class="badge">&#9658; DecodeLabs &middot; Cybersecurity &middot; Batch 2026</div>
+        <h1>Caesar <span>Cipher</span></h1>
+        <p>// Encryption &amp; decryption engine &mdash; basic confidentiality logic via mono-alphabetic substitution</p>
+      </div>
+      <div class="project-tag">
+        <div class="num">P2</div>
+        <div class="lbl">Project</div>
+      </div>
+    </header>
+
+    <!-- MODE TOGGLE -->
+    <div class="mode-row">
+      <button class="mode-btn active-enc" data-mode="encrypt" id="encBtn">&#8679; Encrypt</button>
+      <button class="mode-btn" data-mode="decrypt" id="decBtn">&#8681; Decrypt</button>
+    </div>
+
+    <!-- INPUT / OUTPUT PANELS -->
+    <div class="main-grid">
+      <div class="panel">
+        <div class="panel-label">
+          <span class="dot dot-in"></span>
+          <span id="inputLabel">Plaintext input</span>
+        </div>
+        <textarea id="inputText" placeholder="Enter your message here..." spellcheck="false">Hello World</textarea>
+      </div>
+      <div class="panel">
+        <div class="panel-label">
+          <span class="dot dot-enc" id="outputDot"></span>
+          <span id="outputLabel">Ciphertext output</span>
+        </div>
+        <div class="output-box enc" id="outputBox">Khoor Zruog</div>
+        <button class="copy-btn" id="copyBtn">&#8853; Copy output</button>
+      </div>
+    </div>
+
+    <!-- SHIFT CONTROL -->
+    <div class="shift-panel">
+      <div class="shift-top">
+        <div>
+          <div class="shift-label">Shift key &mdash; n</div>
+          <div style="margin-top: 6px;">
+            <span class="shift-formula" id="formulaDisplay">E(x) = (x + <span id="shiftInFormula">3</span>) % 26</span>
+          </div>
+        </div>
+        <div class="shift-display">
+          <div class="shift-num" id="shiftVal">3</div>
+          <div class="shift-unit">/ 25</div>
+        </div>
+      </div>
+      <input type="range" min="1" max="25" value="3" id="shiftSlider" step="1">
+      <div class="shift-ticks">
+        <span>1</span><span>5</span><span>10</span><span>13</span><span>ROT13</span><span>20</span><span>25</span>
+      </div>
+    </div>
+
+    <!-- STATS -->
+    <div class="stats-row">
+      <div class="stat-card">
+        <div class="stat-val" id="statTotal">11</div>
+        <div class="stat-lbl">Total chars</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val" id="statShifted">10</div>
+        <div class="stat-lbl">Shifted letters</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val" id="statSkipped">1</div>
+        <div class="stat-lbl">Preserved (spaces)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val" id="statKey" style="color: var(--accent);">3</div>
+        <div class="stat-lbl">Active key</div>
+      </div>
+    </div>
+
+    <!-- ALPHABET MAP -->
+    <div class="alpha-panel">
+      <div class="alpha-title">Alphabet mapping &mdash; plain &rarr; cipher</div>
+      <div class="alpha-grid" id="alphaGrid"></div>
+    </div>
+
+    <!-- STEP BY STEP -->
+    <div class="step-panel">
+      <div class="step-title">Step-by-step breakdown &mdash; first character</div>
+      <div id="stepFlow" class="step-flow"></div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-brand">Decode<span>Labs</span></div>
+      <div class="footer-info">
+        BATCH 2026 &middot; PROJECT 02 &middot; CYBERSECURITY<br>
+        BASIC ENCRYPTION &amp; DECRYPTION
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="js/cipher.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>
