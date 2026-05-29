@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/logo.svg" alt="Caesar Cipher Logo" width="200"/>
+<img src="images/caesar_cipher_logo.svg" alt="Caesar Cipher Logo" width="200"/>
 
 <br/>
 
