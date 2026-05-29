@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="decodelabs-logo.jpg" alt="DecodeLabs Logo" width="180"/>
+<img src="images/logo.svg" alt="Caesar Cipher Logo" width="200"/>
 
 <br/>
 
@@ -8,7 +8,7 @@
 
 ### Basic Encryption & Decryption Engine
 
-![Python](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat)
@@ -18,17 +18,33 @@
 
 ---
 
-*Project 2 of the DecodeLabs Cybersecurity Industrial Training Program*
+**Designed & Built by [Sarah Mohamed](https://github.com/Sarah-Mohamed166)**
+
+*Project 2 of the DecodeLabs Cybersecurity Industrial Training Program — Batch 2026*
 
 </div>
 
 ---
 
+## About the Author
+
+| | |
+|---|---|
+| **Developer** | Sarah Mohamed |
+| **GitHub** | [@Sarah-Mohamed166](https://github.com/Sarah-Mohamed166) |
+| **Program** | DecodeLabs Cybersecurity Internship |
+| **Batch** | 2026 |
+| **Project** | #2 — Basic Encryption & Decryption |
+
+> This project was independently designed, coded, and documented by **Sarah Mohamed** as part of the DecodeLabs Cybersecurity Industrial Training Program. Every line of HTML, CSS, and JavaScript — including the cipher logic, the step-by-step breakdown engine, the alphabet mapping visualizer, and the responsive dark UI — was written from scratch.
+
+---
+
 ## Overview
 
-This project implements a **Caesar Cipher** — one of the oldest and most foundational encryption techniques in cryptography. Built as part of the DecodeLabs Cybersecurity Internship (Batch 2026), it demonstrates the core principle of **data confidentiality**: transforming readable plaintext into unreadable ciphertext using a mathematical shift key.
+This project implements a **Caesar Cipher** — one of the oldest and most foundational encryption techniques in cryptography. It demonstrates the core principle of **data confidentiality**: transforming readable plaintext into unreadable ciphertext using a mathematical shift key.
 
-The tool features a fully interactive dark-themed UI with real-time encryption, decryption, an alphabet mapping visualizer, and a step-by-step ASCII breakdown of the cipher logic.
+The tool features a fully interactive dark-themed UI with real-time encryption, decryption, an alphabet mapping visualizer, and a step-by-step ASCII breakdown of the cipher logic — all built with zero frameworks or dependencies.
 
 ---
 
@@ -94,7 +110,9 @@ caesar-cipher/
 │
 ├── index.html              # Main HTML — structure & layout
 ├── README.md               # Project documentation
-├── decodelabs-logo.jpg     # DecodeLabs branding
+│
+├── images/
+│   └── logo.svg            # Custom cipher logo
 │
 ├── css/
 │   └── style.css           # Dark theme, animations, responsive layout
@@ -141,7 +159,7 @@ The Caesar Cipher is a **historical cipher used here for educational purposes on
 | **Tiny key space** | Only 25 possible keys — trivially brute-forced in seconds |
 | **Pattern preservation** | Letter frequency distributions are preserved, making frequency analysis attacks trivial |
 
-Modern encryption (AES-256, RSA) solves both problems through confusion, diffusion, and massive key spaces. This project demonstrates the foundational logic that all cryptographic systems build upon.
+Modern encryption (AES-256, RSA) solves both problems through confusion, diffusion, and massive key spaces. This project demonstrates the foundational IPO logic that all cryptographic systems build upon.
 
 ---
 
@@ -187,14 +205,14 @@ xdg-open index.html    # Linux
 
 <div align="center">
 
-**DecodeLabs Cybersecurity Internship — Batch 2026**
+*Built with 🔐 by **[Sarah Mohamed](https://github.com/Sarah-Mohamed166)***
 
-📞 +91 89330 06408 &nbsp;|&nbsp; ✉️ decodelabs.tech@gmail.com &nbsp;|&nbsp; 🌐 [www.decodelabs.tech](https://www.decodelabs.tech)
-
-📍 Greater Lucknow, India
+*"Master the logic of the shift, and you master the foundation of the shield."*
 
 ---
 
-*"Master the logic of the shift, and you master the foundation of the shield."*
+**DecodeLabs Cybersecurity Internship — Batch 2026**
+
+📞 +91 89330 06408 &nbsp;|&nbsp; ✉️ decodelabs.tech@gmail.com &nbsp;|&nbsp; 🌐 [www.decodelabs.tech](https://www.decodelabs.tech)
 
 </div>
